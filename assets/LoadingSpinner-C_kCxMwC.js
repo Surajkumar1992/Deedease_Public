@@ -1,0 +1,1 @@
+import{j as e}from"./index-DGvoSfcP.js";function t({message:r="Loading..."}){return e.jsxs("div",{className:"flex flex-col items-center justify-center py-20 gap-3 text-gray-500",children:[e.jsx("div",{className:"w-8 h-8 border-4 border-blue-600 border-t-transparent rounded-full animate-spin"}),e.jsx("p",{className:"text-sm",children:r})]})}export{t as L};
