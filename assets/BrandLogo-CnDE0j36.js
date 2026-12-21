@@ -1,1 +1,0 @@
-import{j as e}from"./index-KRzOJAbQ.js";function t(){return e.jsxs("div",{className:"flex items-center justify-center gap-2.5 mb-8",children:[e.jsx("img",{src:"/deedease-mark.svg",alt:"",className:"h-10 w-auto"}),e.jsx("span",{className:"text-white font-bold text-2xl",children:"Deedease"})]})}export{t as B};
