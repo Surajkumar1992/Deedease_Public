@@ -1,0 +1,1 @@
+function p(t,e="Something went wrong."){var o;const r=(o=t==null?void 0:t.response)==null?void 0:o.data;return r?typeof r=="string"?r:r.detail?r.detail:r.error?r.error:Object.entries(r).map(([i,n])=>{const s=Array.isArray(n)?n.join(" "):String(n);return i==="non_field_errors"?s:`${i.replace(/_/g," ")}: ${s}`}).join(" ")||e:e}export{p as a};

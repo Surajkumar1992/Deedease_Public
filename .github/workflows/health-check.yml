@@ -33,7 +33,7 @@ jobs:
         run: |
           set -u
           fail=0
-          for path in / /main.js /styles.css /privacy.html; do
+          for path in / /privacy/ /buyers/ /sitemap.xml; do
             code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 --retry 2 --retry-delay 3 "$SITE_URL$path" || echo 000)
             echo "$path -> $code"
             [ "$code" = "200" ] || { echo "::error::$path returned $code"; fail=1; }

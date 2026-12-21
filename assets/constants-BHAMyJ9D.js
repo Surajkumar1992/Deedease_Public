@@ -1,0 +1,1 @@
+const a={active:"badge-processing",completed:"badge-completed",cancelled:"badge-cancelled"},l={buyer:"Buyer",seller:"Seller",lawyer:"Lawyer",staff:"Deedease team",admin:"Admin"};function s(e){return"/"+(e.split("/")[1]||"dashboard")}export{l as R,a as S,s as p};
